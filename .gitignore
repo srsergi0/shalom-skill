@@ -1,0 +1,4 @@
+# Tickets, rótulos y comprobantes llevan datos personales
+*.pdf
+dist/
+node_modules/

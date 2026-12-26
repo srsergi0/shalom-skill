@@ -1,0 +1,11 @@
+{
+  "name": "shalom-skill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "build": "bun build --compile --aot --trim --minify shalom.ts"
+  },
+  "engines": { "bun": ">=1.5.0" }
+}
